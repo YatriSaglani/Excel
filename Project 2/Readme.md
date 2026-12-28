@@ -5,7 +5,6 @@
 This project focuses on analyzing sales transaction data using Microsoft Excel. It demonstrates advanced Excel skills, including data analysis, financial calculations, statistical analysis, PivotTables, interactive dashboards, and data visualization.
 
 The objective is to transform raw sales data into meaningful business insights that help understand sales performance, profitability, regional performance, and monthly trends.
-
 ## 🎯 Project Objectives
 
 - Analyze sales and profit performance.
