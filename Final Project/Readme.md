@@ -142,5 +142,3 @@ Computer Engineering Student
 GitHub: [YatriSaglani](https://github.com/YatriSaglani)
 
 ---
-
-⭐ If you find this project interesting, feel free to explore the repository!
