@@ -139,12 +139,8 @@ The Excel workbook contains the following worksheets:
 -   Excel formulas and functions
 -   Slicers and Timeline
 
-## Project Outcome
+## 👩‍💻 Conclusion
 
-This project demonstrates how Microsoft Excel can be used to prepare
-transaction data, perform sales analysis, calculate business metrics,
-and build an interactive reporting dashboard.
+The **Retail Sales Analysis** project demonstrates the practical use of Microsoft Excel for organising retail transaction data, analysing sales performance, identifying customer purchasing patterns, and generating meaningful business insights through formulas, PivotTables, charts, and an interactive dashboard.
 
-------------------------------------------------------------------------
 
-**Project File:** `Retail_Sales_Analytics_Dashboard.xlsx`
